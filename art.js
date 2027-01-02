@@ -1,4 +1,4 @@
-// Generated from ReviewApp/Design/PlateArt.swift, PackArt.swift, RimArt.swift and from Domain/ by
+// Generated from Sofrarium/Design/PlateArt.swift, PackArt.swift, RimArt.swift and from Domain/ by
 // scripts/site/build.sh. Do not edit.
 // Each stroke: pigment, line width (0 fills), path in a box from -1 to 1.
 export const drawings = {
